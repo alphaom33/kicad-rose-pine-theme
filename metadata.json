@@ -1,0 +1,23 @@
+{
+    "$schema": "https://go.kicad.org/pcm/schemas/v1",
+    "name": "Rosé Pine",
+    "description": "Rosé Pine in Kicad",
+    "description_full": "Rosé Pine is the best theme, and should be used everywhere",
+    "identifier": "com.github.alphaom33.kicad-rose-pine-theme",
+    "type": "colortheme",
+    "author": {
+        "name": "Matthew Borchert"
+    },
+    "license": "MIT",
+    "resources": {
+        "github": "https://github.com/alphaom33/kicad-rose-pine-theme"
+    },
+    "versions": [
+        {
+            "version": "1.0",
+            "status": "stable",
+            "kicad_version": "6",
+            "download_url": "https://github.com/alphaom33/kicad-rose-pine-theme/releases/download/v1.0/Gruvbox_v1.0.zip"
+        }
+    ]
+}
