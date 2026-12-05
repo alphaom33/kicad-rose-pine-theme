@@ -28,7 +28,8 @@
 
 ### Rosé Pine
 
-<img width="256" alt="Rosé Pine with KiCad" src="https://github.com/user-attachments/assets/3d9df6a3-0ee3-43f2-b934-83cf8f2806c2" />
+<img width="256" alt="Rosé Pine with KiCad Schematic Editor" src="./assets/schematic-rose-pine.png" />
+<img width="256" alt="Rosé Pine with KiCad PCB Editor" src="./assets/pcb-rose-pine.png" />
 
 ### Rosé Pine Moon
 
