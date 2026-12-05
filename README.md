@@ -1,13 +1,46 @@
-# kicad-rose-pine-theme
-The best theme, for KiCAD
+<p align="center">
+    <img src="https://github.com/rose-pine/rose-pine-theme/raw/main/assets/icon.png" width="80" />
+    <h2 align="center">Rosé Pine for KiCad</h2>
+</p>
 
-Based on [Rose Pine](https://rosepinetheme.com/)
+<p align="center">All natural pine, faux fur and a bit of soho vibes for the classy minimalist</p>
 
 ## Installation
-Place RosePine.json in the directory matching your operating system
-- Linux ~/.config/kicad/colors or ~/.config/kicad/6.0/colors
-- Windows: %APPDATA%\kicad\6.0\colors
-- OSX: ~/Library/Preferences/kicad/colors or ~/Library/Preferences/kicad/6.0/colors
+
+1. Open KiCad
+2. Go to `Plugin and Content Manager`
+3. Click on `Themes` tab
+4. Select `Rosé Pine`
+
+## Usage
+
+1. Open `Preferences` (either `Ctrl+,` or `Preferences`->`Preferences...`)
+2. Expand the `Schematic Editor` section
+3. Click on the `Colors` submenu
+4. Select `Rosé Pine` from the dropdown
+5. Repeat for every other editor
+
+> [!NOTE]
+> This will not change KiCad's overall UI theme.
+> If that is your desire, also try https://github.com/rose-pine/gtk
+
+## Gallery
+
+### Rosé Pine
+
+<img width="256" alt="Rosé Pine with KiCad" src="https://github.com/user-attachments/assets/3d9df6a3-0ee3-43f2-b934-83cf8f2806c2" />
+
+### Rosé Pine Moon
+
+<img width="256" alt="Rosé Pine Moon with KiCad" src="https://github.com/user-attachments/assets/0acf279b-492c-4d75-acba-9de1d6cc8fcb" />
+
+### Rosé Pine Dawn
+
+<img width="256" alt="Rosé Pine Dawn with KiCad" src="https://github.com/user-attachments/assets/fb1b1d16-55e8-45db-b388-7c25250b8022" />
+
+## Contributing
+
+to build the package, run `build.sh`
 
 <!-- BLOOM_BUILD_START -->
 This theme was built using [bloom](https://github.com/rose-pine/rose-pine-bloom):
