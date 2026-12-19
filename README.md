@@ -9,8 +9,10 @@
 
 1. Open KiCad
 2. Go to `Plugin and Content Manager`
-3. Click on `Themes` tab
+3. Click on `Color themes` tab
 4. Select `Rosé Pine`
+5. Press `Install`
+6. Press `Apply Pending Changes`
 
 ## Usage
 
