@@ -35,11 +35,13 @@
 
 ### Rosé Pine Moon
 
-<img width="256" alt="Rosé Pine Moon with KiCad" src="https://github.com/user-attachments/assets/0acf279b-492c-4d75-acba-9de1d6cc8fcb" />
+<img width="256" alt="Rosé Pine Moon with KiCad Schematic Editor" src="./assets/schematic-rose-pine-moon.png" />
+<img width="256" alt="Rosé Pine Moon with KiCad PCB Editor" src="./assets/pcb-rose-pine-moon.png" />
 
 ### Rosé Pine Dawn
 
-<img width="256" alt="Rosé Pine Dawn with KiCad" src="https://github.com/user-attachments/assets/fb1b1d16-55e8-45db-b388-7c25250b8022" />
+<img width="256" alt="Rosé Pine Dawn with KiCad Schematic Editor" src="./assets/schematic-rose-pine-dawn.png" />
+<img width="256" alt="Rosé Pine Dawn with KiCad PCB Editor" src="./assets/pcb-rose-pine-dawn.png" />
 
 ## Contributing
 
