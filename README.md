@@ -30,18 +30,24 @@
 
 ### Rosé Pine
 
+<div style="display: flex">
 <img width="256" alt="Rosé Pine with KiCad Schematic Editor" src="./assets/schematic-rose-pine.png" />
 <img width="256" alt="Rosé Pine with KiCad PCB Editor" src="./assets/pcb-rose-pine.png" />
+</div>
 
 ### Rosé Pine Moon
 
+<div style="display: flex">
 <img width="256" alt="Rosé Pine Moon with KiCad Schematic Editor" src="./assets/schematic-rose-pine-moon.png" />
 <img width="256" alt="Rosé Pine Moon with KiCad PCB Editor" src="./assets/pcb-rose-pine-moon.png" />
+</div>
 
 ### Rosé Pine Dawn
 
+<div style="display: flex">
 <img width="256" alt="Rosé Pine Dawn with KiCad Schematic Editor" src="./assets/schematic-rose-pine-dawn.png" />
 <img width="256" alt="Rosé Pine Dawn with KiCad PCB Editor" src="./assets/pcb-rose-pine-dawn.png" />
+</div>
 
 ## Contributing
 
